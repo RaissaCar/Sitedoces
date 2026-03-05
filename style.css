@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Betania+Patmos+In&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    color: #ffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+a:hover{
+    opacity: 0.7;
+    color: #FFA500;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 8vh;
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0.7;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+  
+}
+.Nav-list{
+    list-style: none;
+    display: flex;
+ 
+   
+}
+.Nav-list li{
+    letter-spacing: 3px;
+    margin-left: 32px;
+  
+}
+.inicio{
+ background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.pexels.com/photos/2147834/pexels-photo-2147834.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+h1 {
+    color: #ffff;
+    font-size:55px;
+}
+.Titulo1{
+  color: #FFA500;
+    font-size:25px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15vh;  
+     letter-spacing: 4px;  
+  font-family: "Betania Patmos In", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.Titulo2{
+    color: #000000;
+    font-size:35px;
+    display: flex;
+    justify-content: center;
+    margin-top: 1vh;  
+     letter-spacing: 4px; 
+}
+p{
+    color: #ffff;
+    margin-top: 5vh;
+    width: 55vh;
+    text-align: justify;
+}
+button{
+    background-color: #FFA500;
+    color: #ffff;
+    font-size: 15px;
+     margin-top: 8vh;
+    width:200px;
+    height: 50px;
+    border-radius: 20px;
+
+}
+
+.Produtos{
+    height: 70vh;
+     
+}
+.Sobre{
+  background-color: rgb(0, 0, 0);
+  height: 100vh;  
+}
+.image-produto img{
+margin-left: 20vh;
+margin-top: 16.4vh;
+width: 70vh;
+
+
+}
