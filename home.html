@@ -1,43 +1,180 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
     <title>Rai Doces</title>
+    
 </head>
+
 <body>
-     <header>
-        <main class="inicio">
-        <nav>
-            <a class="logo" id="comeco">Rai Doces</a>
-            <ul class="Nav-list">
-                <li><a href="home.html">Ínicio</li>
-                <li><a href="#Produtos">Produto</a></li>
-                <li><a href="#Sobre">Sobre nós</a></li>
-                <li><a href="">Contato</a></li>
-            </ul>
-        </nav>
-       <!-- <div class="introducao">
-        <h1 >MADE WITH LOVE</h1>
-        <p>Delicious homemade treats made with love to make every moment sweeter. Enjoy the taste of happiness in every bite.</p>
-        <button>EXPLORE</button>
-       </div> -->
-       </main>
-       <main class="Produtos">
-          <h2 id="Produtos" class="Titulo1">Conheça os nossos</h2> 
-          <h2  class="Titulo2">PRODUTOS</h1> 
-        <div class="image-produto">
-            <img src="https://www.daninoce.com.br/wp-content/uploads/2020/04/imagem-destaque-bolo-aniversrio-960x625.jpg">
+
+<header>
+    <nav class="nav-bar" id="inicio">
+        <a class="logo" id="comeco" href="#inicio">Rai Doces</a>
+
+        <ul class="nav-list">
+            <li><a href="#inicio">Ínicio</a></li>
+            <li><a href="#produtos">Produto</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+    <!-- INÍCIO -->
+    <section class="inicio-container">
+        <div id="intro">
+            <h1>ENTRE O MUNDO DOS DOCES </h1>
+            <p>
+               Receitas especiais feitas para surpreender seu paladar.
+            </p>
+            <button>EXPLORE</button>
         </div>
-       
-       </main>
-       <main class="Sobre">
-         
-        <div class="Titulo2">
-       
+    </section>
+
+
+    <!-- PRODUTOS -->
+    <section class="Produtos-container" id="produtos">
+
+        <div class="Titulos">
+            <h2 id="titulo1">Conheça os nossos</h2>
+            <h2 id="titulo2">PRODUTOS</h2>
         </div>
-       </main>
-     </header>
+
+        <div class="exibicao">
+
+            <div id="exib-1">
+                <h5>A combinação mais amada do Brasil</h5>
+
+                <p>
+                    Delicie-se com a combinação mais amada do Brasil em sua versão mais nobre!
+                    Nosso Bolo Ninho com Nutella Supreme traz três camadas de massa de pão de ló
+                    de chocolate fofinha, molhada com calda artesanal, recheada generosamente
+                    com mousse de Leite Ninho genuíno e camadas puras de Nutella Ferrero.
+                    Finalizado com uma cobertura de buttercream de Ninho e raspas de chocolate nobre.
+                    É a escolha perfeita para transformar qualquer dia em uma celebração.
+                </p>
+
+                <img src="https://www.daninoce.com.br/wp-content/uploads/2020/04/imagem-destaque-bolo-aniversrio-960x625.jpg"
+                     alt="Bolo de chocolate">
+            </div>
+
+
+            <div id="exib-2">
+
+                <div class="text-exib-2">
+
+                    <h5>A combinação mais amada do Brasil</h5>
+
+                    <p>
+                        Delicie-se com a combinação mais amada do Brasil em sua versão mais nobre!
+                        Nosso Bolo Ninho com Nutella Supreme traz três camadas de massa de pão de ló
+                        de chocolate fofinha, molhada com calda artesanal, recheada generosamente
+                        com mousse de Leite Ninho genuíno e camadas puras de Nutella Ferrero.
+                    </p>
+
+                    <p>
+                        Finalizado com uma cobertura de buttercream de Ninho e raspas de chocolate
+                        nobre. É a escolha perfeita para transformar qualquer dia em uma celebração.
+                    </p>
+
+                </div>
+
+                <div class="icons">
+
+                    <div id="cake">
+                        <img src="icons/cake.svg" alt="Bolos" width="24">
+                    </div>
+
+                    <div id="brigadeiro">
+                        <img src="icons/doce.svg" alt="Doces" width="24">
+                    </div>
+
+                    <div id="torta">
+                        <img src="icons/torta.svg" alt="Tortas" width="24">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+     
+
+    <!-- QUALIDADE -->
+    <section class="qualidade-container">
+    <div class="icons-2">
+
+                    <div >
+                        <img src="icons/chocolate.svg" alt="Bolos" width="24">
+                    </div>
+
+                    <div>
+                        <img src="icons/qualidade.svg"  width="24">
+                    </div>
+
+                    
+                    <div>
+                        <img src="icons/entrega.svg" alt="Tortas" width="20">
+                    </div>
+                       <div>
+                        <img src="icons/feliz.svg" alt="Tortas" width="24">
+                    </div>
+
+                </div>
+
+    </section>
+
+</main>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo e descrição -->
+    <div class="footer-logo">
+      <h2>Rai Doces</h2>
+      <p>Delícias feitas com amor para tornar cada momento inesquecível.</p>
+    </div>
+
+    <!-- Links rápidos -->
+    <div class="footer-links">
+      <h3>Links</h3>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-contact">
+      <h3>Contato</h3>
+      <p>Email: contato@raidoces.com</p>
+      <p>Telefone: (11) 99999-9999</p>
+      <p>São Paulo, Brasil</p>
+    </div>
+
+    <!-- Redes sociais -->
+    <div class="footer-social">
+      <h3>Siga-nos</h3>
+      <a href="#"><img src="icons/facebook.svg" alt="Facebook" width="24"></a>
+      <a href="#"><img src="icons/instagram.svg" alt="Instagram" width="24"></a>
+      <a href="#"><img src="icons/whatsapp.svg" alt="WhatsApp" width="24"></a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Rai Doces. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
 </body>
 </html>
